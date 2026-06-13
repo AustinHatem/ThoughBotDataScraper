@@ -1,0 +1,6 @@
+curl-cffi
+httpx
+numpy
+praw
+python-dotenv
+scikit-learn
